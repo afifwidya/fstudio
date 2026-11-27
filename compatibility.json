@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "app_version": "1.1.0",
+  "gflow": {
+    "recommended_version": "0.101.2",
+    "supported_versions": [
+      "0.101.2"
+    ],
+    "release_notes": "Kontrak gflow-cli 0.101.2 terverifikasi (10s = 30 kredit, 8s = 24 kredit, 9:16 720p audio native)."
+  },
+  "updated_at": "2026-11-27"
+}
